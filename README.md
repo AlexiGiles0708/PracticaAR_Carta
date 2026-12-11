@@ -15,6 +15,8 @@ Al apuntar la cámara a la carta, **Vuforia la reconoce y coloca un objeto 3D en
 Se subió al **Target Manager** de Vuforia (base de datos `CartaPractica`, ancho real de 0.063 m) y obtuvo
 **5 estrellas**, por lo que se detecta rápido y de forma estable.
 
+<img src="docs/t.png" width="180" alt="Target">
+
 ## Cómo ejecutarlo
 
 1. Importa `add-vuforia-package-11-4-4.unitypackage` ([developer.vuforia.com](https://developer.vuforia.com/downloads/sdk)); no está en el repo por pesar 131 MB.
