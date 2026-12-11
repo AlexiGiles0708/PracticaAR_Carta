@@ -1,0 +1,30 @@
+# Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Vuforia (caché que genera al ejecutar)
+/QCAR/
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Paquete de Vuforia (131 MB, supera el límite de GitHub). Ver README.
+/Packages/com.ptc.vuforia.engine-*.tgz
